@@ -2,7 +2,7 @@
 
 Lightspeed HDL is a Visual Studio Code extension for HDL and FPGA work. It adds highlighting, navigation, snippets, formatting, and viewers for common vendor files.
 
-This repository is the public home for documentation and issue tracking. The extension source code is not published here.
+This repository is the public home for documentation and issue tracking.
 
 ## Install
 
@@ -45,6 +45,6 @@ Include your VS Code version, operating system, Lightspeed HDL version, and a sm
 
 ## License
 
-Lightspeed HDL is proprietary software from CFOGE LOGIC. Installation and use of the official extension are allowed under the license shipped with the extension. The source code is not open source.
+Lightspeed HDL is proprietary software from CFOGE LOGIC. Installation and use of the official extension are allowed under the license shipped with the extension.
 
 Third-party snippets, grammars, and the icon remain under their own licenses.
