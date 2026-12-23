@@ -1,6 +1,6 @@
 # Lightspeed HDL
 
-Lightspeed HDL is a Visual Studio Code extension for HDL and FPGA work. It adds highlighting, navigation, snippets, formatting, and viewers for common vendor files.
+Lightspeed HDL is a VS Code extension for HDL and FPGA work aimed at being as fast as possible. It adds highlighting, navigation, snippets, formatting, and viewers for common vendor files.
 
 This repository is the public home for documentation and issue tracking.
 
